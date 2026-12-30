@@ -1,0 +1,21 @@
+---
+---
+
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+html,
+html[data-mode] {
+  --main-bg: #fff5f9 !important;
+  --sidebar-bg: #ffd1e3 !important;
+  --topbar-bg: #fff5f9 !important;
+  --card-bg: #ffe6f0 !important;
+  --link-color: #c2185b !important;
+  --heading-color: #880e4f !important;
+  --sidebar-muted-color: #8a3a5c !important;
+  --sidebar-active-color: #880e4f !important;
+  --site-title-color: #880e4f !important;
+}
